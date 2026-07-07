@@ -1,0 +1,26 @@
+{
+  "projects": [
+    {
+      "title": "Portfolio Website",
+      "description": "Native JavaScript CRUD",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React"
+      ],
+      "id": "-xIjMYHS8to"
+    },
+    {
+      "title": "To-Do App",
+      "description": "Native Javascript To-Do List",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "id": "8mUpHjkZwtQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
