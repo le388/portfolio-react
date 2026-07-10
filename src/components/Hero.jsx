@@ -23,13 +23,13 @@ function Hero() {
                 </a>
             </div>
         </div>
-        {/* <div className="avatar-card">
+        <div className="avatar-card">
             <div className="avatar-inner">
                 <div className="avatar-placeholder">
                     <img className="avatar" src="/images/Rick Astley1.jpg" alt="" />
                 </div>
             </div>
-        </div> */}
+        </div>
         </section>
     )
 }
